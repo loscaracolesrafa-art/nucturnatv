@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NocturnaTV</title>
+<meta name="theme-color" content="#0b0b0c">
+<!-- Etiquetas de clasificación para adultos: permiten que filtros y controles parentales bloqueen el sitio correctamente. NO las elimines. -->
+<meta name="rating" content="adult">
+<meta name="RATING" content="RTA-5042-1996-1400-1577-RTA">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Confirmación de mayoría de edad (ver README: para contenido explícito real, añade verificación legal) -->
+<div id="gate" class="gate" hidden>
+  <div class="gate-box">
+    <h1>Contenido para mayores de 18</h1>
+    <p>Este sitio puede incluir material para adultos. Confirma que tienes la edad legal en tu país para continuar.</p>
+    <button id="gateYes" class="btn red">Tengo 18 años o más</button>
+    <button id="gateNo" class="btn ghost">Salir</button>
+  </div>
+</div>
+
+<header class="top">
+  <button id="menuBtn" class="icon" aria-label="Menú">☰</button>
+  <a class="logo" href="#home">Nocturna<span>TV</span></a>
+  <input id="q" type="search" placeholder="Buscar videos…" autocomplete="off">
+</header>
+
+<nav id="side" class="side" aria-label="Menú lateral"></nav>
+<div id="scrim" class="scrim"></div>
+
+<main id="main"></main>
+
+<!-- REPRODUCTOR PROPIO -->
+<section id="player" class="player" hidden>
+  <div id="stage" class="stage">
+    <video id="v" playsinline preload="metadata"></video>
+    <div id="ctrl" class="ctrl">
+      <div class="bar-top">
+        <button id="closeBtn" class="icon" aria-label="Cerrar">←</button>
+        <span id="ptitle"></span>
+      </div>
+      <button id="big" class="big" aria-label="Reproducir/Pausar">▶</button>
+      <div class="bar-bot">
+        <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Progreso">
+        <div class="row">
+          <button id="pp" class="icon">▶</button>
+          <span id="time">0:00 / 0:00</span>
+          <span class="sp"></span>
+          <button id="mute" class="icon">🔊</button>
+          <input id="vol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volumen">
+          <button id="speed" class="icon txt">1x</button>
+          <button id="fs" class="icon">⛶</button>
+        </div>
+      </div>
+    </div>
+    <div id="skipMsg" class="skipmsg"></div>
+  </div>
+  <div class="pinfo">
+    <h2 id="pname"></h2>
+    <p id="pdesc"></p>
+    <button id="pfav" class="btn ghost">♡ Favorito</button>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
