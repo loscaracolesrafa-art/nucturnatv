@@ -2,8 +2,6 @@
   "_ayuda": "Para agregar videos: copia un bloque, cambia id (único), title, src (URL directa a .mp4/.webm), thumb, duration (segundos) y category.",
   "mediaBase": "",
   "videos": [
-    {"id":"flower","title":"Flor (prueba)","description":"Video de prueba de MDN, dominio público.","category":"Pruebas","duration":6,"thumb":"","src":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
-    {"id":"bbb720","title":"Big Buck Bunny 720p (10 s)","description":"Fragmento de prueba del cortometraje abierto de Blender.","category":"Pruebas","duration":10,"thumb":"","src":"https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4"},
-    {"id":"bbb320","title":"Big Buck Bunny completo (320p)","description":"Cortometraje abierto de Blender, versión ligera.","category":"Animación","duration":596,"thumb":"","src":"https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4"}
+    {"id":"prueba","title":"Video de prueba","description":"Video generado para comprobar el reproductor.","category":"Pruebas","duration":20,"thumb":"prueba.jpg","src":"prueba.mp4"}
   ]
 }
