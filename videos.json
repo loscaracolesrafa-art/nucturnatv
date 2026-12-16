@@ -2,11 +2,8 @@
   "_ayuda": "Para agregar videos: copia un bloque, cambia id (único), title, src (URL directa a .mp4/.webm), thumb, duration (segundos) y category.",
   "mediaBase": "",
   "videos": [
-    {"id":"bbb","title":"Big Buck Bunny","description":"Cortometraje animado abierto de Blender (video de prueba).","category":"Animación","duration":596,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"},
-    {"id":"ed","title":"Elephants Dream","description":"Primer cortometraje abierto de Blender (video de prueba).","category":"Animación","duration":653,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"},
-    {"id":"sintel","title":"Sintel","description":"Fantasía animada de Blender (video de prueba).","category":"Fantasía","duration":888,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"},
-    {"id":"tos","title":"Tears of Steel","description":"Ciencia ficción con efectos visuales (video de prueba).","category":"Ciencia ficción","duration":734,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"},
-    {"id":"fbb","title":"For Bigger Blazes","description":"Clip corto de prueba.","category":"Clips","duration":15,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"},
-    {"id":"fbe","title":"For Bigger Escapes","description":"Clip corto de prueba.","category":"Clips","duration":15,"thumb":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg","src":"https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"}
+    {"id":"flower","title":"Flor (prueba)","description":"Video de prueba de MDN, dominio público.","category":"Pruebas","duration":6,"thumb":"","src":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"bbb720","title":"Big Buck Bunny 720p (10 s)","description":"Fragmento de prueba del cortometraje abierto de Blender.","category":"Pruebas","duration":10,"thumb":"","src":"https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4"},
+    {"id":"bbb320","title":"Big Buck Bunny completo (320p)","description":"Cortometraje abierto de Blender, versión ligera.","category":"Animación","duration":596,"thumb":"","src":"https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4"}
   ]
 }
